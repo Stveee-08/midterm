@@ -1,0 +1,71 @@
+{
+  "cv": {
+    "name": "Steve Ratu",
+    "title": "Frontend Developer",
+    "summary": "Experienced developer with a passion for web technologies.",
+    "experience": [
+      {
+        "company": "Accenture",
+        "role": "Frontend Developer",
+        "duration": " 2025- Present",
+        "description": "Developed responsive web apps using React."
+      }
+    ],
+    "education": [
+      {
+        "degree": "Informatics, Computer Science",
+        "school": "Universitas Klabat",
+        "year": "2025"
+      },
+
+      {  
+        "degree": "Information and Network Engineering",
+        "school": "SMKN 1 AMURANG",
+        "year": "2023"
+      },
+
+      {  
+        "degree": "Vice Chairman of The Class",
+        "school": "SMPN 3 TATAPAAN",
+        "year": "2020"
+      },
+
+      {  
+        "degree": "Head of The Class",
+        "school": "SDN POPARENG",
+        "year": "2017"
+      }
+
+
+      
+    ],
+    
+    "skills": [
+      {
+        "name": "JavaScript",
+        "image": "/assets/js.png"
+      },
+      {
+        "name": "React",
+        "image": "/assets/react.svg"
+      },
+      {
+        "name": "Tailwind CSS",
+        "image": "/assets/tailwind.png"
+      },
+      {
+        "name": "Node.js",
+        "image": "/assets/nodejs.png"
+      },
+      {
+        "name": "Github",
+        "image": "/assets/github.png"
+      }
+    ],
+    "contact": {
+      "email": "steveratu@gmail.com",
+      "phone": "085796200020",
+      "linkedin": "belum ada :()"
+    }
+  }
+}
